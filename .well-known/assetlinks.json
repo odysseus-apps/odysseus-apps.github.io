@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.odysseus",
+      "sha256_cert_fingerprints": [
+        "7A:BF:BA:B3:45:66:A8:3C:DC:CD:B2:FB:FE:35:11:15:C4:50:A8:C7:3F:6E:DE:AF:28:3A:3B:7D:8A:32:6C:0D"
+      ]
+    }
+  }
+]
